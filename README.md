@@ -24,7 +24,7 @@ A toolkit for scraping, filtering, and screening internship/job listings from [H
 
 ```bash
 # Clone
-git clone https://github.com/<your-username>/cedarsJobs.git
+git clone https://github.com/Purestreams/cedarsJobs.git
 cd cedarsJobs
 
 # Install dependencies (uv)
