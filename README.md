@@ -1,6 +1,10 @@
 # HKU CEDARS NETjobs Scraper & Screener
 
+English | [中文](README_CN.md)
+
 A toolkit for scraping, filtering, and screening internship/job listings from [HKU CEDARS NETjobs](https://web2.cedars.hku.hk/jobs/).
+
+![Job Viewer Screenshot](docs/screenshot.png)
 
 ## Features
 
