@@ -1,0 +1,12 @@
+[
+  {
+    "name": "cookie_name",
+    "value": "cookie_value",
+    "domain": "example.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

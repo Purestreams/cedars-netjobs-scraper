@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Personal data & credentials (kept in personalinfo/ for local use)
+personalinfo/
+cookies.json
+.env
+
+# Scraped output data (regenerate by running scrape_jobs.py)
+job_descriptions*.json
+job_screened.json
+
+# User tracking data (from job_viewer.html)
+job_tracking.json
+
+# Debug artifacts
+debug_*.html
+debug_links.json
+
+# OS files
+.DS_Store
+Thumbs.db

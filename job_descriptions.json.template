@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://web2.cedars.hku.hk/jobs/job_detail.php?job_id=EXAMPLE001",
+    "job_id": "EXAMPLE001",
+    "fields": {
+      "Job ID": "EXAMPLE001",
+      "Posting Date": "2026-01-01",
+      "Employment Type": "Internship",
+      "Employment Mode": "Full-time",
+      "Company Name (Eng)": "Example Company Ltd",
+      "Nature of Business": "Technology",
+      "Origin of Company Ownership": "Hong Kong, China",
+      "No. of Employees": "51-200 employees",
+      "Position Offered": "Software Engineering Intern",
+      "No. of Vacancies": "2",
+      "Job Nature": "IT / Software Development",
+      "Job Description": "<p>Example job description in HTML format...</p>",
+      "Basic Salary": "HKD 10000 per Month",
+      "Work Location": "Hong Kong, China",
+      "Work Mode": "Hybrid work",
+      "Fields of Study Required": "Computer Science",
+      "Level of Award": "Bachelor",
+      "No. of working hours per day": "8",
+      "No. of working days per week": "5",
+      "Closing Date for Application": "2026-12-31",
+      "Email": "hr@example.com",
+      "Application Documents Required": "CV"
+    }
+  }
+]
